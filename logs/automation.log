@@ -1,0 +1,59 @@
+05/25/2026 12:10:19 PM: INFO: **** test_001_AccountRegistration started *** 
+05/25/2026 12:10:20 PM: INFO: Launching Application
+05/25/2026 12:10:20 PM: INFO: Clicking on My Account Page 
+05/25/2026 12:10:21 PM: INFO: Proving customer details for registration
+05/25/2026 12:10:30 PM: INFO: **** test_001_AccountRegistration finished *** 
+05/25/2026 12:11:52 PM: INFO: **** test_001_AccountRegistration started *** 
+05/25/2026 12:11:53 PM: INFO: Launching Application
+05/25/2026 12:11:53 PM: INFO: Clicking on My Account Page 
+05/25/2026 12:11:54 PM: INFO: Proving customer details for registration
+05/25/2026 12:11:56 PM: INFO: **** test_001_AccountRegistration finished *** 
+05/25/2026 12:11:58 PM: INFO: **** test_002_AccountRegistration finished *** 
+05/25/2026 12:58:43 PM: INFO: **** test_001_AccountRegistration started *** 
+05/25/2026 12:58:43 PM: INFO: Launching Application
+05/25/2026 12:58:43 PM: INFO: Clicking on My Account Page 
+05/25/2026 12:58:45 PM: INFO: Proving customer details for registration
+05/25/2026 12:58:46 PM: INFO: **** test_001_AccountRegistration finished *** 
+05/25/2026 12:58:48 PM: INFO: **** test_002_AccountRegistration finished *** 
+05/25/2026 04:27:32 PM: INFO: ******* Starting test_002_login **********
+05/25/2026 04:27:34 PM: INFO: ******* test_002_login **********
+05/25/2026 04:27:34 PM: INFO: ******* test_002_login **********
+05/25/2026 04:29:23 PM: INFO: ******* Starting test_002_login **********
+05/25/2026 04:29:27 PM: INFO: ******* test_002_login **********
+05/25/2026 04:29:27 PM: INFO: ******* test_002_login **********
+05/25/2026 04:33:55 PM: INFO: ******* Starting test_002_login **********
+05/25/2026 04:33:57 PM: INFO: ******* test_002_login **********
+05/25/2026 04:33:57 PM: INFO: ******* test_002_login **********
+05/25/2026 04:34:27 PM: INFO: **** test_001_AccountRegistration started *** 
+05/25/2026 04:34:28 PM: INFO: Launching Application
+05/25/2026 04:34:28 PM: INFO: Clicking on My Account Page 
+05/25/2026 04:34:29 PM: INFO: Proving customer details for registration
+05/25/2026 04:34:30 PM: INFO: **** test_001_AccountRegistration finished *** 
+05/25/2026 04:34:32 PM: INFO: **** test_002_AccountRegistration finished *** 
+05/25/2026 04:34:33 PM: INFO: ******* Starting test_002_login **********
+05/25/2026 04:34:36 PM: INFO: ******* test_002_login **********
+05/25/2026 04:34:36 PM: INFO: ******* test_002_login **********
+05/25/2026 10:33:42 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:35:00 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:37:08 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:39:30 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:39:36 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:39:42 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:39:48 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:39:54 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:41:58 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:42:08 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:42:33 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:42:41 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:43:41 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:43:52 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:46:16 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:46:25 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:49:30 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:49:37 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:55:39 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:55:46 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:55:53 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:56:00 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:56:06 PM: INFO: ******* test_loginDdt *******
+05/25/2026 10:56:06 PM: INFO: ******* test_loginDdt End *******
